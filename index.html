@@ -1693,7 +1693,7 @@
     .checkbox-list{display:grid;gap:12px;margin-top:16px;}
     .check{display:grid;grid-template-columns:22px 1fr;gap:10px;color:var(--ink-muted);font-size:12px;line-height:1.5;}
     .box{width:18px;height:18px;border:1.5px solid var(--border-strong);background:white;margin-top:1px;}
-    .sign-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;}
+    .sign-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px;}
     .sign-card{border:1px solid var(--border);background:var(--cream);padding:14px;min-height:112px;}
     .sign-card strong{display:block;margin-bottom:6px;color:var(--ink);font-size:12px;font-weight:500;}
     .sign-card span{color:var(--ink-muted);font-size:11px;line-height:1.5;}
@@ -1831,12 +1831,11 @@
       </div>
       <div class="section" style="margin-top:0;">
         <p class="eyebrow">Sign-Off</p>
-        <h2>Reviewers</h2>
+        <h2>Approvers</h2>
         <div class="sign-grid">
-          <div class="sign-card"><strong>Founder</strong><span>Yael</span><div class="line">Approved / Notes</div></div>
-          <div class="sign-card"><strong>Head of Product</strong><span>Sarena</span><div class="line">Approved / Notes</div></div>
-          <div class="sign-card"><strong>PD Architecture</strong><span>Federica</span><div class="line">Approved / Notes</div></div>
-          <div class="sign-card"><strong>Power User / UAT</strong><span>Lillian</span><div class="line">Approved / Notes</div></div>
+          <div class="sign-card"><strong>Yael</strong><div class="line">Approved / Notes</div></div>
+          <div class="sign-card"><strong>Sarena</strong><div class="line">Approved / Notes</div></div>
+          <div class="sign-card"><strong>Federica</strong><div class="line">Approved / Notes</div></div>
         </div>
       </div>
     </section>
